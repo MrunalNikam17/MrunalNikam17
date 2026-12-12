@@ -49,7 +49,6 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=MrunalNikam17&show_icons=true&theme=dark&hide_border=true"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrunalNikam17&layout=compact&theme=dark&hide_border=true"/>
 </p>
-<img src="https://leetcard.jacoblin.cool/<LEETCODE_USERNAME>?theme=dark&ext=heatmap"/>
+<img src="https://leetcard.jacoblin.cool/<Mrunal_NikamE>?theme=dark&ext=heatmap"/>
 
-## Beyond code
-Secretary, Arts Club, IIIT Vadodara (Aug 2024–Apr 2026): led campus cultural events and drove a 40% increase in student participation.
+
