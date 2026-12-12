@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Mrunal Nikam 👋</h1>
 <p align="center">
   B.Tech CSE @ IIIT Vadodara (2023–2027) · GATE Qualified · Software Engineer Intern @ Reliance<br/>
-  📍 Mumbai, Maharashtra<br/>
-  <b>Looking for a 6-month SDE internship (Jan–Jun 2027)</b>
+  📍 Pune, Maharashtra<br/>
+
 </p>
 
 <p align="center">
