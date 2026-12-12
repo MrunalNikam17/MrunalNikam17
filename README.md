@@ -14,9 +14,9 @@
 
 ## About
 - 💼 Interned at **Reliance Industries (GMS Digital)**: built a full-stack grievance management system used by 4 user roles
-- 🧩 **500+ LeetCode problems** solved (arrays, graphs, dynamic programming)
-- 🤖 Interested in backend systems, applied ML and GenAI (RAG, LLM apps)
-- 🎓 GATE qualified · Completed NVIDIA's *Fundamentals of Deep Learning*
+
+- 🤖 Interested in SDE, applied ML and GenAI (RAG, LLM apps)
+- 🎓 GATE qualified 
 
 ## Experience
 **Software Engineering Intern, Reliance Industries Limited (Jun–Jul 2026)**
