@@ -58,7 +58,7 @@ Built a Site Grievance Management System used by four user roles (HR, Team Head,
 
 ---
 
-## 🛠️ Toolbox
+##🛠️ Tech Stack
 
 **Languages**<br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
