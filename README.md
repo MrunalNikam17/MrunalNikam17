@@ -1,32 +1,79 @@
+<h1 align="center">Mrunal Nikam</h1>
+<h3 align="center">I turn messy problems into working systems. ⚙️</h3>
 
-# Hi, I'm Mrunal Nikam 👋
+<p align="center">
+  CSE @ IIIT Vadodara · GATE Qualified · SWE Intern @ Reliance<br/>
+  <i>Backend systems, applied AI, and software that explains itself.</i>
+</p>
 
-**CSE student at IIIT Vadodara · GATE qualified · Software Engineering Intern at Reliance**
-I build backend systems and AI applications. Open to 2027 SDE / AI engineer internships.
+<p align="center">
+  <a href="https://www.linkedin.com/in/mrunal-nikam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:mrunalnikam1724@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrunal-nikam-20465628a/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-500%2B_solved-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mrunalnikam1724@gmail.com)
+<p align="center"><b>🎯 Open to SDE / AI Engineer internships · 2027</b></p>
 
-## Featured projects
+---
 
-| Project | What it does |
-|---|---|
-| [**ApplyPilot**](https://github.com/MrunalNikam17/applypilot) | Explainable AI job portal. Match scores are computed deterministically, and the LLM is used only for extraction and grounded explanations. Ingests jobs from 5 public APIs. *(FastAPI, PostgreSQL + pgvector, Redis, Groq, Docker)* |
-| [**YouTubeRAG**](https://github.com/MrunalNikam17/youtuberag) | Ask questions about any YouTube video and get answers grounded in its transcript. *(LangChain, FAISS, Whisper, FastAPI)* |
-| [**Auto-Triage Voice Assistant**](https://github.com/MrunalNikam17/auto-triage-voice-assistant) | Transcribes spoken requests and routes them by category and urgency. *(Whisper, DistilBERT, LangGraph)* |
-| [**RateLimitr**](https://github.com/MrunalNikam17/ratelimitr) | Rate limiting service that protects APIs from abuse. *(add algorithm + stack)* |
+## 🚀 Things I've built
 
-## Experience
+### 🧭 ApplyPilot
+*Job matching you can trust: scores are computed, not guessed.*
 
-**Software Engineering Intern, Reliance Industries (Jun–Jul 2026)**
-Built a grievance management system (Angular 17, Node.js, SQL Server) with role-based dashboards for 4 user types, REST APIs, and SLA breach analytics.
+An explainable AI job portal. Every match percentage comes from deterministic, component-level scoring, and the LLM is only used to extract structure and write explanations grounded in your resume. Jobs flow in from five public APIs through a two-stage (rules + LLM) extraction pipeline.
 
-## Tech
+`FastAPI` `PostgreSQL` `pgvector` `Redis` `Groq` `Docker`
 
-**Languages:** Python · TypeScript · JavaScript · Java · C/C++ · SQL
-**Backend:** FastAPI · Node.js · Express · Redis · PostgreSQL · MySQL · MongoDB
-**AI:** PyTorch · Scikit-learn · LangChain · LangGraph · RAG · FAISS
-**Tools:** Docker · Nginx · GitHub Actions · Linux · Git
+### 🎥 YouTubeRAG
+*Skip the two-hour video. Just ask it a question.*
 
-![LeetCode stats](https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&ext=heatmap)
+Ask anything about a YouTube video and get answers grounded in its transcript, powered by retrieval-augmented generation.
+
+`LangChain` `FAISS` `Whisper` `FastAPI`
+
+### 🎙️ Auto-Triage Voice Assistant
+*Say it out loud. It sorts the rest.*
+
+Transcribes spoken requests and automatically classifies and routes them by category and urgency.
+
+`Whisper` `DistilBERT` `LangGraph`
+
+### 🚦 RateLimitr
+*Because every API needs a bouncer.*
+
+A rate limiting service that protects APIs from abuse and traffic spikes.
+
+`Python` `Redis` `Docker`
+
+---
+
+## 💼 Experience
+
+**Software Engineering Intern · Reliance Industries (GMS Digital)** · Jun–Jul 2026
+
+Built a Site Grievance Management System used by four user roles (HR, Team Head, Team Member, Site User):
+- Role-based dashboards and access control with Angular HTTP interceptors
+- Normalized SQL Server schema, REST APIs, and binary attachment storage
+- Analytics for grievance status, team workload, and SLA breach monitoring
+
+---
+
+## 🛠️ Toolbox
+
+**Languages** · Python, TypeScript, JavaScript, Java, C/C++, SQL
+**Backend** · FastAPI, Node.js, Express, REST APIs
+**Frontend** · Angular, React, Streamlit
+**AI** · PyTorch, Scikit-learn, LangChain, LangGraph, RAG, FAISS
+**Data & infra** · PostgreSQL, SQL Server, MySQL, MongoDB, Redis, Docker, Nginx, GitHub Actions
+
+
+
+---
+
+## 🧩 LeetCode
+
+*600+ problems and counting. Arrays, graphs, and dynamic programming.*
+
+<a href="https://leetcode.com/u/Mrunal_Nikam/">
+  <img src="https://leetcard.jacoblin.cool/Mrunal_Nikam?theme=dark&ext=heatmap" alt="LeetCode stats"/>
+</a>
