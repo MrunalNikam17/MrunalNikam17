@@ -3,7 +3,7 @@
 
 <p align="center">
   CSE @ IIIT Vadodara · GATE Qualified · SWE Intern @ Reliance<br/>
-  <i>Full-stack engineering meets applied AI/ML.</i>
+ <h2 align="center">🚀 Full Stack Engineering meets Applied AI/ML</h2>
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center"><b>🎯 Open to Full Stack SWE · AI/ML Engineer roles · Internships 2027</b></p>
----
+
 
 ## 🚀 Things I've built
 
