@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mrunal-nikam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:mrunalnikam1724@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Open_to-Internships_2027-2EA44F?style=flat-square"/>
+ 
 </p>
 
 <p align="center"><b>🎯 Open to Full Stack SWE · AI/ML Engineer roles · Internships 2027</b></p>
