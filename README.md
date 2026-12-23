@@ -49,7 +49,7 @@ A rate limiting service that protects APIs from abuse and traffic spikes.
 
 ## 💼 Experience
 
-**Software Engineering Intern · Reliance Industries (GMS Digital)** · Jun–Jul 2026
+**Software Development Intern · Reliance Industries (GMS Digital)** · Jun–Jul 2026
 
 Built a Site Grievance Management System used by four user roles (HR, Team Head, Team Member, Site User):
 - Role-based dashboards and access control with Angular HTTP interceptors
