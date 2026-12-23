@@ -3,7 +3,7 @@
 
 <p align="center">
   CSE @ IIIT Vadodara · GATE Qualified · SWE Intern @ Reliance<br/>
-  <i>Backend systems, applied AI, and software that explains itself.</i>
+  <i>Full-stack engineering meets applied AI/ML.</i>
 </p>
 
 <p align="center">
@@ -11,8 +11,7 @@
   <a href="mailto:mrunalnikam1724@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<p align="center"><b>🎯 Open to SDE / AI Engineer internships · 2027</b></p>
-
+<p align="center"><b>🎯 Open to Full Stack SWE · AI/ML Engineer roles · Internships 2027</b></p>
 ---
 
 ## 🚀 Things I've built
